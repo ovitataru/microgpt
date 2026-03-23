@@ -1,0 +1,3 @@
+# microgpt
+
+The most atomic way to train and run inference for a GPT in pure, dependency-free Python.
